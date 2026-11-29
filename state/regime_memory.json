@@ -2,14 +2,6 @@
   "agent_name": "QuantPulse Macro Strategist",
   "regime_history": [
     {
-      "timestamp_utc": "2026-11-15T16:47:05.961041+00:00",
-      "regime": "RISK-OFF DEFENSIVE",
-      "annualized_vol_pct": 51.0,
-      "usd_inr": 94.25,
-      "new_headlines": 0,
-      "summary": "### QuantPulse Macro Regime Briefing (`RISK-OFF DEFENSIVE`)\n- **FX & Liquidity Anchor**: `USD/INR = 94.25` | Lead tracked asset `BITCOIN` at `$64,647.74` (`-20.7%` 30D, RSI `21.2`).\n- **Sentiment Crit"
-    },
-    {
       "timestamp_utc": "2026-11-15T16:53:22.622158+00:00",
       "regime": "RISK-OFF DEFENSIVE",
       "annualized_vol_pct": 50.8,
@@ -240,11 +232,19 @@
       "usd_inr": 93.0,
       "new_headlines": 0,
       "summary": "*Educational simulation only.*\n\n*   **Regime & Volatility:** The market is in a \"Risk-Off Defensive\" state, characterized by significant negative 30D returns (avg. -25%) and elevated realized volatili"
+    },
+    {
+      "timestamp_utc": "2026-11-29T16:48:34.459382+00:00",
+      "regime": "RISK-OFF DEFENSIVE",
+      "annualized_vol_pct": 56.17,
+      "usd_inr": 93.0,
+      "new_headlines": 0,
+      "summary": "**Educational Simulation Only**\n\n*   **Regime & Volatility:** The market reflects a Risk-Off Defensive state, evidenced by 30-day drawdowns exceeding -26%. Annualized volatility remains elevated (45\u20136"
     }
   ],
   "seen_headline_ids": [
     "14469675"
   ],
-  "total_runs": 31,
-  "last_run_utc": "2026-11-29T06:13:02.733542+00:00"
+  "total_runs": 32,
+  "last_run_utc": "2026-11-29T16:48:34.459382+00:00"
 }
