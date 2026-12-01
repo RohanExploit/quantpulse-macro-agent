@@ -2,14 +2,6 @@
   "agent_name": "QuantPulse Macro Strategist",
   "regime_history": [
     {
-      "timestamp_utc": "2026-11-16T05:24:02.812482+00:00",
-      "regime": "RISK-OFF DEFENSIVE",
-      "annualized_vol_pct": 52.0,
-      "usd_inr": 94.25,
-      "new_headlines": 0,
-      "summary": "*Educational Simulation Only.*\n\n*   **Regime & Volatility:** The market is in a \"Risk-Off Defensive\" state, characterized by significant negative momentum (avg. -25% 30D returns) and elevated realized"
-    },
-    {
       "timestamp_utc": "2026-11-16T18:04:36.266186+00:00",
       "regime": "RISK-OFF DEFENSIVE",
       "annualized_vol_pct": 52.03,
@@ -240,11 +232,19 @@
       "usd_inr": 92.31,
       "new_headlines": 0,
       "summary": "**Educational Simulation Only**\n\n*   **Regime & Volatility:** Crypto assets exhibit a RISK-OFF profile, characterized by high realized volatility (45%\u201363%) and significant 30-day drawdowns. RSI levels"
+    },
+    {
+      "timestamp_utc": "2026-12-01T14:56:41.908665+00:00",
+      "regime": "RISK-OFF DEFENSIVE",
+      "annualized_vol_pct": 56.83,
+      "usd_inr": 92.31,
+      "new_headlines": 0,
+      "summary": "**Educational Simulation Only**\n\n*   **Regime & Volatility:** The market reflects a Risk-Off defensive posture, characterized by steep 30-day negative returns (-22% to -25%) and heightened annualized "
     }
   ],
   "seen_headline_ids": [
     "14469675"
   ],
-  "total_runs": 34,
-  "last_run_utc": "2026-11-30T20:55:49.420827+00:00"
+  "total_runs": 35,
+  "last_run_utc": "2026-12-01T14:56:41.908665+00:00"
 }
