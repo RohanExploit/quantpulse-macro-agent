@@ -2,14 +2,6 @@
   "agent_name": "QuantPulse Macro Strategist",
   "regime_history": [
     {
-      "timestamp_utc": "2026-11-29T16:48:34.459382+00:00",
-      "regime": "RISK-OFF DEFENSIVE",
-      "annualized_vol_pct": 56.17,
-      "usd_inr": 93.0,
-      "new_headlines": 0,
-      "summary": "**Educational Simulation Only**\n\n*   **Regime & Volatility:** The market reflects a Risk-Off Defensive state, evidenced by 30-day drawdowns exceeding -26%. Annualized volatility remains elevated (45\u20136"
-    },
-    {
       "timestamp_utc": "2026-11-30T06:53:40.358123+00:00",
       "regime": "RISK-OFF DEFENSIVE",
       "annualized_vol_pct": 56.07,
@@ -240,11 +232,19 @@
       "usd_inr": 92.3,
       "new_headlines": 0,
       "summary": "**Educational Simulation Only.**\n\n*   **Regime & Volatility:** The market exhibits a \"Risk-Off Defensive\" posture characterized by severe negative 30D momentum (avg. -24.3%) and extreme annualized vol"
+    },
+    {
+      "timestamp_utc": "2026-12-18T14:46:20.674600+00:00",
+      "regime": "RISK-OFF DEFENSIVE",
+      "annualized_vol_pct": 77.77,
+      "usd_inr": 92.3,
+      "new_headlines": 0,
+      "summary": "**Educational Simulation Only.**\n\n*   **Regime & Volatility:** The market is in a \"Risk-Off Defensive\" state, characterized by sustained negative momentum (18%\u201329% monthly drawdown) and elevated reali"
     }
   ],
   "seen_headline_ids": [
     "14469675"
   ],
-  "total_runs": 61,
-  "last_run_utc": "2026-12-18T04:27:44.409783+00:00"
+  "total_runs": 62,
+  "last_run_utc": "2026-12-18T14:46:20.674600+00:00"
 }
