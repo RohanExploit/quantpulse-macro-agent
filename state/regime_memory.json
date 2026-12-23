@@ -2,14 +2,6 @@
   "agent_name": "QuantPulse Macro Strategist",
   "regime_history": [
     {
-      "timestamp_utc": "2026-12-08T10:13:31.093701+00:00",
-      "regime": "RISK-OFF DEFENSIVE",
-      "annualized_vol_pct": 77.27,
-      "usd_inr": 92.73,
-      "new_headlines": 0,
-      "summary": "**Educational Simulation Only.**\n\n*   **Regime & Volatility:** The market is in a deep \"Risk-Off\" liquidation phase. Assets exhibit extreme realized volatility (>70%) paired with severe RSI oversold c"
-    },
-    {
       "timestamp_utc": "2026-12-09T01:43:35.052992+00:00",
       "regime": "RISK-OFF DEFENSIVE",
       "annualized_vol_pct": 77.1,
@@ -240,11 +232,19 @@
       "usd_inr": 92.8,
       "new_headlines": 0,
       "summary": "**Educational Simulation Only**\n\n*   **Regime & Volatility:** Assets are entrenched in a RISK-OFF state, characterized by high realized volatility (74.5%\u201384.7%) and synchronized drawdowns. The negativ"
+    },
+    {
+      "timestamp_utc": "2026-12-23T15:36:15.527413+00:00",
+      "regime": "RISK-OFF DEFENSIVE",
+      "annualized_vol_pct": 80.23,
+      "usd_inr": 92.85,
+      "new_headlines": 0,
+      "summary": "**Educational Simulation Only.**\n\n*   **Regime & Volatility:** The market exhibits a \"Risk-Off Defensive\" state characterized by high realized volatility (75%\u201385%) and significant drawdown clusters. P"
     }
   ],
   "seen_headline_ids": [
     "14469675"
   ],
-  "total_runs": 75,
-  "last_run_utc": "2026-12-23T05:12:43.282939+00:00"
+  "total_runs": 76,
+  "last_run_utc": "2026-12-23T15:36:15.527413+00:00"
 }
