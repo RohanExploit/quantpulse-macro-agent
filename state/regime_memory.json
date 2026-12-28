@@ -2,14 +2,6 @@
   "agent_name": "QuantPulse Macro Strategist",
   "regime_history": [
     {
-      "timestamp_utc": "2026-12-18T04:27:44.409783+00:00",
-      "regime": "RISK-OFF DEFENSIVE",
-      "annualized_vol_pct": 77.67,
-      "usd_inr": 92.3,
-      "new_headlines": 0,
-      "summary": "**Educational Simulation Only.**\n\n*   **Regime & Volatility:** The market exhibits a \"Risk-Off Defensive\" posture characterized by severe negative 30D momentum (avg. -24.3%) and extreme annualized vol"
-    },
-    {
       "timestamp_utc": "2026-12-18T14:46:20.674600+00:00",
       "regime": "RISK-OFF DEFENSIVE",
       "annualized_vol_pct": 77.77,
@@ -240,11 +232,19 @@
       "usd_inr": 92.89,
       "new_headlines": 0,
       "summary": "*Educational simulation only.*\n\n*   **Regime & Volatility:** The market is in a \"Risk-Off Defensive\" state, characterized by high realized volatility (74%\u201386% annualized) and significant 30-day drawdo"
+    },
+    {
+      "timestamp_utc": "2026-12-28T18:42:59.949307+00:00",
+      "regime": "RISK-OFF DEFENSIVE",
+      "annualized_vol_pct": 80.7,
+      "usd_inr": 93.5,
+      "new_headlines": 0,
+      "summary": "*Educational simulation only.*\n\n*   **Regime & Volatility:** Crypto markets exhibit high-beta drawdown characteristics, with annualized volatility (75%\u201386%) decoupling from RSI stability. This confirm"
     }
   ],
   "seen_headline_ids": [
     "14469675"
   ],
-  "total_runs": 90,
-  "last_run_utc": "2026-12-28T05:15:46.709935+00:00"
+  "total_runs": 91,
+  "last_run_utc": "2026-12-28T18:42:59.949307+00:00"
 }
